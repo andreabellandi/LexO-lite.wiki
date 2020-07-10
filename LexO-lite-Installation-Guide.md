@@ -1,5 +1,3 @@
-# LexO-lite Installation Guide
-
 This guide aims to provide compilation and installation instructions for those who are not familiar with *Java* or *Apache Tomcat.*
 
 ## Requirements
